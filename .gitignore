@@ -1,0 +1,5 @@
+# author: codex | 2026-08-05
+__pycache__/
+*.pyc
+yolo11*.pt
+verification_*.png

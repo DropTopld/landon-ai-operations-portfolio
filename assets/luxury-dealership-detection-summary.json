@@ -1,0 +1,57 @@
+{
+  "_author": "codex",
+  "_created": "2026-08-05",
+  "checked_et": "2026-08-05T23:56:21-04:00",
+  "model": "yolo11s.pt",
+  "annotation_layer": "supervision 0.30.0",
+  "source_credit": "Omar Ramadan / Pexels photo 25857424",
+  "source_license_url": "https://www.pexels.com/license/",
+  "source_sha256": "94dbfb3a19d31f7c1268801557903248dc3616083c74b2d65a01a84c8f3f7fe3",
+  "output_sha256": "8615905e5b2d84a401ef9ed8051c9027d0beb5b535ed83ca5682fae119a1beb9",
+  "vehicle_count": 4,
+  "classes": {
+    "car": 4
+  },
+  "detections": [
+    {
+      "class": "car",
+      "confidence": 0.8951,
+      "xyxy": [
+        1135.09,
+        991.15,
+        3135.66,
+        2015.89
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.8846,
+      "xyxy": [
+        3317.5,
+        1205.41,
+        4098.38,
+        1681.44
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.8237,
+      "xyxy": [
+        0.43,
+        1150.27,
+        762.36,
+        1781.93
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.8183,
+      "xyxy": [
+        4025.94,
+        1180.4,
+        4238.84,
+        1607.04
+      ]
+    }
+  ]
+}

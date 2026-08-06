@@ -1,0 +1,89 @@
+{
+  "_author": "codex",
+  "_created": "2026-08-05",
+  "checked_et": "2026-08-05T23:57:46-04:00",
+  "passed": true,
+  "privacy_hits": [],
+  "checks": [
+    {
+      "page": "index.html",
+      "viewport": "desktop",
+      "images": [
+        {
+          "src": "assets/portfolio-knowledge-graph.png",
+          "loaded": true
+        },
+        {
+          "src": "assets/job-market-command-center.png",
+          "loaded": true
+        },
+        {
+          "src": "assets/luxury-dealership-detected.jpg",
+          "loaded": true
+        }
+      ],
+      "missing_local_links": [],
+      "horizontal_overflow": false,
+      "console_errors": [],
+      "screenshot": "verification_index_desktop.png"
+    },
+    {
+      "page": "roboflow-demo.html",
+      "viewport": "desktop",
+      "images": [
+        {
+          "src": "assets/luxury-dealership-source.jpg",
+          "loaded": true
+        },
+        {
+          "src": "assets/luxury-dealership-detected.jpg",
+          "loaded": true
+        }
+      ],
+      "missing_local_links": [],
+      "horizontal_overflow": false,
+      "console_errors": [],
+      "screenshot": "verification_roboflow-demo_desktop.png"
+    },
+    {
+      "page": "index.html",
+      "viewport": "mobile",
+      "images": [
+        {
+          "src": "assets/portfolio-knowledge-graph.png",
+          "loaded": true
+        },
+        {
+          "src": "assets/job-market-command-center.png",
+          "loaded": true
+        },
+        {
+          "src": "assets/luxury-dealership-detected.jpg",
+          "loaded": true
+        }
+      ],
+      "missing_local_links": [],
+      "horizontal_overflow": false,
+      "console_errors": [],
+      "screenshot": "verification_index_mobile.png"
+    },
+    {
+      "page": "roboflow-demo.html",
+      "viewport": "mobile",
+      "images": [
+        {
+          "src": "assets/luxury-dealership-source.jpg",
+          "loaded": true
+        },
+        {
+          "src": "assets/luxury-dealership-detected.jpg",
+          "loaded": true
+        }
+      ],
+      "missing_local_links": [],
+      "horizontal_overflow": false,
+      "console_errors": [],
+      "screenshot": "verification_roboflow-demo_mobile.png"
+    }
+  ]
+}

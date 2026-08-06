@@ -11,6 +11,11 @@ This repository is the sanitized public proof surface used in job applications. 
 - AI creator production controls
 - Trading research and risk automation
 - Founder-led revenue operations
+- Vehicle inventory visual QA built with Roboflow Supervision
+
+## Roboflow Proof Build
+
+`roboflow_vehicle_inventory_demo.py` runs YOLO inference, filters vehicle classes, uses Roboflow Supervision for annotation, and writes both a visual output and a hash-backed JSON detection receipt. The public comparison is at `roboflow-demo.html`.
 
 ## Claim Standard
 
